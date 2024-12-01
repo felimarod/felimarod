@@ -2,6 +2,9 @@
 
 👩‍💻 I'm currently searching job, learning about laravel and springboot.
 
+Too, I'm doing an app for mobile in flutter with SQLite.
+More info in my [GitLab](https://gitlab.com/afmartinr), specifically in [mom-app](https://gitlab.com/afmartinr/mom-app) or on their website [mom-app-docs](https://mom-app-22fefd.gitlab.io/) .
+
 ## 🌐 Socials:
 [![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://felimarod.github.io/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felimarod/)
